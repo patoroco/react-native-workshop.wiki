@@ -17,9 +17,27 @@ Aún así, si surge cualquier problema con la instalación, mi correo es patoroc
 
 
 # Primera prueba
-Para asegurarnos de que está todo correcto, crearemos un proyecto nuevo (no hace falta entender nada, simplemente que compile) ejecutando en una terminal el comando `react-native init HelloWorld`.
+Para asegurarnos de que está todo correcto, crearemos un proyecto nuevo (no hace falta entender nada, simplemente que compile) ejecutando en una terminal:
+```
+react-native init HelloWorld
+```
 
-Después de que se genere todo el scaffolding del proyecto, podremos entrar dentro de la carpeta (`cd HelloWorld` en Linux / Mac) y ejecutar por un lado `react-native run-android` (hay que tener el simulador encendido)
+Después de que se genere todo el scaffolding del proyecto, podremos entrar dentro de la carpeta:
+```
+cd HelloWorld`
+```
+Y ejecutar por un lado la app de android (hay que tener el simulador encendido):
+```
+react-native run-android
+```
+
+
+En el caso de iOS (únicamente posible desde Mac OS X), abrir el archivo `ios/HelloWorld.xcodeproj` con doble click, y pulsar sobre el botón de play de arriba a la izquierda.
+
 
 # Links interesantes
-- 
+
+- [Components lifecycle](https://facebook.github.io/react/docs/component-specs.html)
+- [Reusable components](https://facebook.github.io/react/docs/reusable-components.html)
+- [Learn ES2015](http://babeljs.io/docs/learn-es2015/)
+- [Flexbox guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
