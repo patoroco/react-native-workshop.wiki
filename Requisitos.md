@@ -24,7 +24,7 @@ react-native init HelloWorld
 
 Después de que se genere todo el scaffolding del proyecto, podremos entrar dentro de la carpeta:
 ```
-cd HelloWorld`
+cd HelloWorld
 ```
 Y ejecutar por un lado la app de android (hay que tener el simulador encendido):
 ```
