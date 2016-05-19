@@ -16,6 +16,8 @@ Disclaimer: no se javascript
 - API client.
 
 
+- Instalar en un dispositivo físico (iPhone / Android. Menú del desarrollador)
+
 Cosas guays:
 - Redux
 - Reactotron?
