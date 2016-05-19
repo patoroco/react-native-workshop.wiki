@@ -10,7 +10,7 @@
 - [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/).
 
 - Props / state
-- Ciclo de vida de un componente
+- Ciclo de vida de un componente [FB: Component Specs and Lifecycle](https://facebook.github.io/react/docs/component-specs.html)
 
 - Usar módulos externos (estructura de una librería externa: Gradle, cocoapods...)
 - API client.
