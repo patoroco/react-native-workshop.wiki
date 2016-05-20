@@ -1,5 +1,3 @@
-# Disclaimer: no se javascript
-
 - Presentación de lo que es React Native y tecnologías utilizadas. ([Landing FB](https://facebook.github.io/react-native/))
 
 - Explicar un poco cómo se organiza un proyecto node y demás.
